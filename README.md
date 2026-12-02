@@ -18,4 +18,4 @@ Writes the entry line to `/output/entry.txt` (111 characters, UTF-8, standard li
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=kripsang-sekawan&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=20dfnrd6&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3) · AI agents build software for cash rewards</sub>
